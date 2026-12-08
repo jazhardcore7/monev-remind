@@ -40,6 +40,27 @@ app\build\outputs\apk\debug\app-debug.apk
 
 (ukuran ±11 MB)
 
+### APK release (ditandatangani)
+
+APK siap pasang juga tersedia di halaman **Releases** repo GitHub ini.
+
+Untuk membangunnya sendiri, buat file `keystore.properties` di root proyek (file ini dan folder `keystore/` tidak di-commit):
+
+```
+storeFile=keystore/absen-monev-release.jks
+storePassword=<password>
+keyAlias=absenmonev
+keyPassword=<password>
+```
+
+Lalu jalankan:
+
+```powershell
+.\gradlew.bat assembleRelease
+```
+
+Hasilnya: `app\build\outputs\apk\release\app-release.apk` (±8 MB). Simpan keystore dan password-nya baik-baik: pembaruan aplikasi harus ditandatangani dengan kunci yang sama, kalau tidak aplikasi lama harus dihapus dulu (riwayat ikut hilang). Tanpa `keystore.properties`, `assembleRelease` menghasilkan APK tanpa tanda tangan yang tidak bisa dipasang.
+
 ## Cara pasang di ponsel
 
 **Lewat kabel (adb):**
@@ -50,7 +71,7 @@ app\build\outputs\apk\debug\app-debug.apk
 & "$env:LOCALAPPDATA\Android\Sdk\platform-tools\adb.exe" install -r app\build\outputs\apk\debug\app-debug.apk
 ```
 
-**Tanpa kabel:** salin `app-debug.apk` ke ponsel (Google Drive, WhatsApp ke diri sendiri, dll.), buka file-nya, lalu izinkan "Instal aplikasi tidak dikenal" untuk aplikasi pengelola file tersebut.
+**Tanpa kabel:** unduh APK dari halaman Releases langsung di ponsel, atau salin `app-debug.apk` ke ponsel (Google Drive, WhatsApp ke diri sendiri, dll.), buka file-nya, lalu izinkan "Instal aplikasi tidak dikenal" untuk aplikasi pengelola file tersebut.
 
 Setelah terpasang, buka aplikasi dan ikuti 5 langkah onboarding: URL Monev (wajib), izin notifikasi, izin alarm tepat waktu, pengecualian optimasi baterai, dan petunjuk Autostart. Langkah izin boleh dilewati; statusnya tampil merah di Pengaturan.
 
