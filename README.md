@@ -80,7 +80,7 @@ Persiapan: selesaikan onboarding dan beri semua izin. Untuk mensimulasikan jam, 
 - [ ] **AC4** — Di hari lain (belum check-in), saat notifikasi tampil set jam ke 16:30 lalu buka aplikasi. Notifikasi hilang; layar utama menampilkan "Sudah check-in pukul 16:30".
 - [ ] **AC5** — Di hari baru, buka aplikasi pukul 09:00 (check-in). Majukan jam ke 15:00, 18:00, 21:00, 23:00: tidak ada notifikasi.
 - [ ] **AC6** — Di hari aktif tanpa check-in, pukul 17:00 (notifikasi tampil), restart ponsel. Setelah boot (dan layar dibuka kuncinya), notifikasi muncul lagi tanpa membuka aplikasi.
-- [ ] **AC7** — Di hari aktif tanpa check-in, set jam 23:59:00 dan tunggu lewat 23:59:59. Notifikasi hilang. Besoknya buka aplikasi → Riwayat menampilkan hari itu "Terlewat" dan streak kembali ke 0.
+- [ ] **AC7** — Di hari aktif tanpa check-in, set jam 23:59:00 dan tunggu lewat 23:59:59. Notifikasi hilang. Besoknya buka aplikasi → Riwayat menampilkan hari itu "Terlewat" dan streak mulai lagi dari 1 (check-in hari ini).
 - [ ] **AC8** — Di Pengaturan, hilangkan centang hari besok pada Hari aktif, tutup aplikasi, lalu majukan tanggal ke besok dan jam melewati 15:00 dan 18:00: tidak ada notifikasi. Buka aplikasi: layar utama menampilkan "Hari ini bukan hari aktif" (abu-abu).
 - [ ] **AC9** — Tekan **Buka Website Monev** di layar utama. Browser (Custom Tab) membuka URL yang tersimpan di Pengaturan. Ulangi lewat aksi **Buka Monev** di notifikasi.
 
